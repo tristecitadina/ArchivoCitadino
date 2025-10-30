@@ -1,0 +1,137 @@
+* {
+    font-family: fantasy;
+}
+.buscar {
+    display: flex;
+}
+.buscar input {
+    padding-left: 100px;
+}
+.wrap {
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    padding-bottom: 200px;
+    background: url(https://img.local.mx/cdn-cgi/image/width=800,quality=75,format=auto,onerror=redirect/2018/12/grafiti-8.jpg);
+    width: 1500px;
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+}
+.wrap-texto {
+    padding-left: 300px;
+    padding-bottom: 400px;
+    font-size: x-large;
+}
+.nav a {
+    text-decoration: none;
+    padding-left: 100px;
+    color: white;
+}
+.nav { 
+    background-color: black;
+}
+.siler img{
+    height: 200px;
+    width: 250px;
+}
+.siler {
+    padding-left: 50px;
+}
+.zombra img {
+    height: 200px;
+    width: 250px;
+}
+.zombra {
+    padding-left: 50px;
+}
+.paraempezar {
+    display: flex;
+}
+.graffiti h2 {
+    padding-left: 50px;
+}
+.finer img {
+    height: 200px;
+    width: 250px;
+}
+.finer{
+    padding-left: 50px;
+}
+.amorio img{
+    height: 200px;
+    width: 250px;
+}
+.amorio {
+    padding-left: 50px;
+}
+.tristecitadina img{
+    height: 200px;
+    width: 250px;
+}
+.tristecitadina {
+    padding-left: 45px;
+}
+.stickers {
+    display: flex;
+}
+.octavio {
+    padding-left: 50px;
+}
+.octavio img {
+    height: 200px;
+    width: 250px;
+}
+.pinchechepe {
+    padding-left: 50px;
+}
+.pinchechepe img {
+    height: 200px;
+    width: 250px;
+}
+.onespayone {
+    padding-left: 50px;
+}
+.onespayone img {
+    height: 200px;
+    width: 250px;
+}
+.conocenos {
+    display: flex;
+}
+.conocenos p {
+    padding-right: 100px;
+    font-size: x-large;
+}
+.conocenosh2 {
+    font-size: x-large
+}
+.contacto {
+    padding-left: 25px;
+}
+.contacto img {
+    height: 15px;
+    width: 15px;
+}
+.contacto a {
+    text-decoration: none;
+    color: white;
+}
+.footer {
+    display: flex;
+    background-color: black;
+    color: whitesmoke;
+}
+.footer p {
+    padding-right: 300px;
+}
+.suscribete {
+    padding-left: 200px
+}
+.informacion li {
+    list-style: none;
+    padding-right: 200px;
+}
+.informacion h3 {
+    padding-left: 40px;
+}
